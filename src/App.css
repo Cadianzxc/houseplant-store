@@ -1,0 +1,42 @@
+/* Full screen landing page */
+.landing-page {
+  background-color: #4caf50; /* plain green background */
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Centered overlay box */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  width: 80%;
+  max-width: 600px;
+}
+
+/* Heading */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Get Started button */
+.get-started-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #388e3c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.get-started-btn:hover {
+  background-color: #2e7030;
+}
